@@ -3,7 +3,7 @@ USE Veda_Internship;
 
 SHOW TABLES;
 
--- Q:1 Show table with data
+-- Q:1 Retrive data from table
 SELECT * FROM employees;
 
 -- Q:2 Perform City wise total employees count
