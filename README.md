@@ -1,0 +1,1 @@
+# Veda_Day21_Basic_SQL_Queries
